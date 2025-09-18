@@ -1,18 +1,19 @@
 import { Ionicons } from "@expo/vector-icons";
 import { useContext, useRef, useState } from "react";
 import {
-    Alert,
-    Keyboard,
-    Modal,
-    StyleSheet,
-    Text,
-    TextInput,
-    TouchableOpacity,
-    View
+  Alert,
+  Keyboard,
+  Modal,
+  StyleSheet,
+  Text,
+  TextInput,
+  TouchableOpacity,
+  View
 } from "react-native";
 import { SwipeListView } from "react-native-swipe-list-view";
 import { accContext } from "../../contexts/accContext";
 import { noteContext } from "../../contexts/noteContext";
+
 
 export default function Notes() {
   const [noteText, setNoteText] = useState("");

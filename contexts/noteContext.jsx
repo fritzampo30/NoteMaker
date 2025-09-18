@@ -13,6 +13,7 @@ export function NoteProvider({ children }) {
   const fetchNotes = async () => {
     if (!user) return;
 
+    
     try {
       const q = query(
         collection(db, "Notes"),

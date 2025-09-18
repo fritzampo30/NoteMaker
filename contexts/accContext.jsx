@@ -11,6 +11,7 @@ export function AccProvider({ children }) {
   const [password, setPassword] = useState("");
   const [user, setUser] = useState(null);
   const router = useRouter();
+  
 
   // 🔹 Create account
   async function createAcc(accData) {

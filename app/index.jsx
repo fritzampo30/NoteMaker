@@ -23,6 +23,7 @@ export default function SignIn() {
     setIsValidEmail(emailRegex.test(text));
   };
 
+  
   const handleSignIn = async () => {
     if (!isValidEmail || email.trim() === "" || password.trim() === "") {
       return;

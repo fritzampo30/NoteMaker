@@ -12,6 +12,7 @@ export default function Profile() {
       { text: "Logout", style: "destructive", onPress: () => logout() },
     ]);
   };
+  
 
   return (
     <View style={styles.container}>

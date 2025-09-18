@@ -15,6 +15,7 @@ export default function About() {
   );
 }
 
+
 const styles = StyleSheet.create({
   container: {
     flexGrow: 1,

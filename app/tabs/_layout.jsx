@@ -2,6 +2,7 @@ import { Ionicons } from "@expo/vector-icons";
 import { Tabs } from "expo-router";
 import { NoteProvider } from "../../contexts/noteContext";
 
+
 export default function TabLayout() {
   return (
     <NoteProvider>

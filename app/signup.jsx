@@ -12,6 +12,7 @@ import {
 } from "react-native";
 import { useAcc } from "../hooks/useAcc";
 
+
 export default function SignUp() {
   const router = useRouter();
   const [security, setSecurity] = useState(true);

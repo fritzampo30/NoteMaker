@@ -10,3 +10,4 @@ export function useNotes() {
 
   return context;
 }
+
